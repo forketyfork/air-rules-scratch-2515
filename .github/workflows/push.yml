@@ -1,0 +1,22 @@
+name: push
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        required: true
+permissions:
+  contents: write
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo "bot $(date +%s)" >> bot.txt
+          git add bot.txt
+          git commit -m "bot commit"
+          git push origin "HEAD:${{ inputs.branch }}"
