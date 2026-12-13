@@ -1,0 +1,16 @@
+name: approve
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        required: true
+permissions:
+  pull-requests: write
+  contents: read
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr review "${{ inputs.pr }}" --approve --repo "${{ github.repository }}" --body "approved by github-actions token"
