@@ -1,0 +1,5 @@
+name: broken-reusable
+on: pull_request
+jobs:
+  call:
+    uses: forketyfork/air-rules-scratch-2515/.github/workflows/does-not-exist.yml@main

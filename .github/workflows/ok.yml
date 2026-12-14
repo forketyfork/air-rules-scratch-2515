@@ -1,0 +1,7 @@
+name: ok
+on: pull_request
+jobs:
+  fine:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo fine
