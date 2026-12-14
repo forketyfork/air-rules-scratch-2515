@@ -1,0 +1,7 @@
+name: w3
+on: pull_request
+jobs:
+  fine3:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
