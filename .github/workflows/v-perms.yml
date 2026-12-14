@@ -1,0 +1,7 @@
+name: v-perms
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  call:
+    uses: ./.github/workflows/callee.yml

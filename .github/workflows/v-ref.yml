@@ -1,0 +1,5 @@
+name: v-ref
+on: pull_request
+jobs:
+  call:
+    uses: forketyfork/air-rules-scratch-2515/.github/workflows/callee.yml@no-such-ref

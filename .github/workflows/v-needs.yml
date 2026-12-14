@@ -1,0 +1,8 @@
+name: v-needs
+on: pull_request
+jobs:
+  a:
+    needs: nope
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo a

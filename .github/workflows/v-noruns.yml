@@ -1,0 +1,6 @@
+name: v-noruns
+on: pull_request
+jobs:
+  a:
+    steps:
+      - run: echo a

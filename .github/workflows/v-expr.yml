@@ -1,0 +1,8 @@
+name: v-expr
+on: pull_request
+jobs:
+  a:
+    if: ${{ foo( }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo a
