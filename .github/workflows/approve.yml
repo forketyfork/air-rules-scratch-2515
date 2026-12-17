@@ -1,3 +1,4 @@
+# Manual approval helper for the scratch repo.
 name: approve
 on:
   workflow_dispatch:
