@@ -1,0 +1,22 @@
+name: sample-ci
+on:
+  pull_request:
+    branches: [sample-actions-base]
+permissions:
+  contents: read
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -c "import test_average; test_average.test_average()"
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: No tab characters in text files
+        run: |
+          if grep -nP '\t' ./*.txt; then
+            echo "Text files must use spaces, not tab characters."
+            exit 1
+          fi
