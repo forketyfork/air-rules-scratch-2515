@@ -1,0 +1,4 @@
+Sample notes
+
+red	the first colour
+blue: the second colour
