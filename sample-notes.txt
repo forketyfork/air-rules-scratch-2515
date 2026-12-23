@@ -1,4 +1,4 @@
 Sample notes
 
-red	the first colour
+red: the first colour
 blue: the second colour
